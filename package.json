@@ -1,0 +1,14 @@
+{
+  "name": "peer-bakhsh-welfare",
+  "version": "0.2.0",
+  "private": true,
+  "description": "Peer Bakhsh Welfare digital system \u2014 Phase 1\u20132 (public site, application, verification, committee console). Zero dependencies, zero external APIs.",
+  "scripts": {
+    "start": "node server/index.js",
+    "check": "node --check server/index.js && node --check server/pos.js && node --check server/store.js && node --check server/screening.js && node --check server/validate.js && node --check server/services.js && node --check server/accounts.js && node --check server/helpline.js",
+    "test": "echo 'Start the server on a scratch DATA_DIR, then see README > Tests'"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

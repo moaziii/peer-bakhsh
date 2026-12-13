@@ -1,0 +1,26 @@
+[Unit]
+Description=Peer Bakhsh Welfare
+After=network.target
+
+[Service]
+User=pbw
+Group=pbw
+WorkingDirectory=/opt/peer-bakhsh
+ExecStart=/usr/bin/node server/index.js
+Restart=always
+RestartSec=3
+Environment=NODE_ENV=production
+Environment=HOST=127.0.0.1
+Environment=PORT=3000
+Environment=DATA_DIR=/var/lib/peer-bakhsh
+Environment=TRUST_PROXY=1
+# dev = login codes are shown on screen (testing only). staff = codes go to the outbox for staff to relay.
+Environment=OTP_MODE=dev
+NoNewPrivileges=true
+ProtectSystem=strict
+ProtectHome=true
+PrivateTmp=true
+ReadWritePaths=/var/lib/peer-bakhsh
+
+[Install]
+WantedBy=multi-user.target

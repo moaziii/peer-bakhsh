@@ -1,0 +1,13 @@
+{
+  "name": "Peer Bakhsh Welfare",
+  "short_name": "Peer Bakhsh",
+  "description": "Apply, track your application, and support clean water, sanitation and a dignified community store.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f4f8f3",
+  "theme_color": "#0f5c3a",
+  "lang": "ur",
+  "dir": "rtl",
+  "icons": [{ "src": "/img/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" }, { "src": "/img/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }, { "src": "/img/icon-512-maskable.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }]
+}
